@@ -104,7 +104,7 @@ export default function ContactSection() {
                     Curriculum Vitae ATS Format (PDF)
                   </div>
                   <div className="font-mono text-xs text-tech-muted">
-                    Dean LEVENEUR — INSA Lyon 3IF
+                    Dean LEVENEUR - INSA Lyon 3IF
                   </div>
                 </div>
               </div>

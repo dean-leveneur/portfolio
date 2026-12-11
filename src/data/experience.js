@@ -1,10 +1,10 @@
 export const experiencesData = [
   {
     type: "work",
-    role: "Stage ouvrier — Maintenance & Outil IA (RunMail)",
+    role: "Stage ouvrier, Maintenance & Outil IA (RunMail)",
     company: "Run Hélico",
     location: "La Réunion, France",
-    period: "Juin 2025 – Juillet 2025",
+    period: "Juin 2025 - Juillet 2025",
     description: "Développement en autonomie d'un outil basé sur l'API OpenAI (LLM) et Flask pour automatiser la gestion des réponses clients (~50 e-mails/jour).",
     highlights: [
       "Conception du parsing des e-mails entrants via imaplib, génération de réponses contextuelles et envoi automatique via smtplib.",
@@ -17,10 +17,10 @@ export const experiencesData = [
 export const educationData = [
   {
     type: "education",
-    degree: "Diplôme d'Ingénieur en Informatique — Cursus 3IF",
+    degree: "Diplôme d'Ingénieur en Informatique - Cursus 3IF",
     institution: "INSA Lyon (Institut National des Sciences Appliquées)",
     location: "Villeurbanne, France",
-    period: "Septembre 2024 – Juin 2029",
+    period: "Septembre 2024 - Juin 2029",
     description: "Formation d'ingénieur généraliste de haut niveau en informatique.",
     details: [
       "Cycle Ingénieur 3IF : Programmation Orientée Objet (Java/C++), Programmation en C, Programmation système, Réseaux & Protocoles (ISO, IP, Routage), Bases de Données (SQL, Oracle, MongoDB), Modélisation UML & Web Java EE.",

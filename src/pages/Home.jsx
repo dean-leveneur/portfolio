@@ -20,7 +20,7 @@ export default function Home() {
               Dean Leveneur
             </h1>
             <p className="text-xs text-minimal-muted font-medium">
-              Élève-Ingénieur INSA Lyon — Département 3IF
+              Élève-Ingénieur INSA Lyon - Département 3IF
             </p>
           </div>
         </div>

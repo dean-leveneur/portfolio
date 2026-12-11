@@ -21,7 +21,7 @@ export default function StageBanner() {
               </div>
 
               <h2 className="font-display text-2xl sm:text-3xl font-bold text-tech-light">
-                À la recherche d'un Stage Ingénieur — Été 2027
+                À la recherche d'un Stage Ingénieur - Été 2027
               </h2>
 
               <p className="text-tech-muted text-sm leading-relaxed max-w-2xl">

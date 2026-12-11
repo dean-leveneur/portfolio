@@ -1,5 +1,5 @@
 export const insa3ifData = {
-  semesterName: "INSA Lyon — Cursus 3IF (Semestre 5)",
+  semesterName: "INSA Lyon - Cursus 3IF (Semestre 5)",
   totalEctsTarget: 30,
   ues: [
     {

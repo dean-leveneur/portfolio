@@ -106,7 +106,7 @@ export default function Hero() {
 
                 <div className="p-3 bg-tech-darkest/70 rounded border border-tech-border/60 text-[11px] space-y-2">
                   <div>
-                    <span className="text-tech-amber">"formation":</span> <span className="text-tech-light">"INSA Lyon — Département 3IF"</span>,
+                    <span className="text-tech-amber">"formation":</span> <span className="text-tech-light">"INSA Lyon - Département 3IF"</span>,
                   </div>
                   <div>
                     <span className="text-tech-amber">"core_languages":</span> [<span className="text-tech-emerald">"C"</span>, <span className="text-tech-emerald">"Python"</span>, <span className="text-tech-emerald">"Java"</span>, <span className="text-tech-emerald">"C++"</span>],

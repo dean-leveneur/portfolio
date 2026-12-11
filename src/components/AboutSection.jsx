@@ -80,7 +80,7 @@ export default function AboutSection() {
           <div className="lg:col-span-7 space-y-4">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-tech-cyan/10 border border-tech-cyan/30 text-tech-cyan font-mono text-xs">
               <Award className="w-3.5 h-3.5" />
-              INSA Lyon — Département Informatique (3IF)
+              INSA Lyon - Département Informatique (3IF)
             </div>
             
             <h3 className="font-display text-2xl font-bold text-tech-light">
