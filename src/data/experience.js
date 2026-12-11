@@ -1,10 +1,10 @@
 export const experiencesData = [
   {
     type: "work",
-    role: "Assistant IA (Intelligence Artificielle) & Automatisation",
+    role: "Stage ouvrier — Maintenance & Outil IA (RunMail)",
     company: "Run Hélico",
     location: "La Réunion, France",
-    period: "Juin 2026 – Août 2026",
+    period: "Juin 2025 – Juillet 2025",
     description: "Développement en autonomie d'un outil basé sur l'API OpenAI (LLM) et Flask pour automatiser la gestion des réponses clients (~50 e-mails/jour).",
     highlights: [
       "Conception du parsing des e-mails entrants via imaplib, génération de réponses contextuelles et envoi automatique via smtplib.",

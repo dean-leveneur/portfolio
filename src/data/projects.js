@@ -45,7 +45,7 @@ export const projectsData = [
       "Création d'un moteur d'injection de pannes (Chaos Engineering de liens et routeurs) forçant la mise à jour instantanée des routes."
     ],
     results: [
-      "Test de résilience et mesure des temps de convergence sur des topographies jusqu'à 50 nœuds.",
+      "Test de résilience et mesure des temps de convergence sur des topologies importées depuis un fichier Excel/CSV saisi par l'utilisateur.",
       "Démonstrateur dynamique d'algorithmes de routage réseau ISO/IP."
     ]
   },
@@ -83,7 +83,7 @@ export const projectsData = [
     title: "RunMail — Automatisation IA de Réponses E-mails",
     category: "IA & Automatisation",
     tagline: "Assistant générant des réponses aux e-mails via l'API OpenAI et une interface web.",
-    period: "2026",
+    period: "2025",
     techStack: ["Python", "Flask", "OpenAI LLM API", "IMAP / SMTP"],
     githubUrl: "https://github.com/dean-leveneur/RunMail",
     detailPath: "/projets/run-helico-ai",
@@ -97,7 +97,6 @@ export const projectsData = [
     ],
     results: [
       "~50 e-mails/jour traités automatiquement en environnement réel.",
-      "Division par 5 du temps de traitement des demandes d'information et réservations."
     ]
   },
 
@@ -116,8 +115,8 @@ export const projectsData = [
     
     context: "Offrir une solution mobile simple aux vendeurs terrain pour comptabiliser les ventes, analyser la rentabilité par catégorie et suivre l'état du stock sans tableur complexe.",
     whatWasDone: [
-      "Conception du modèle de données relationnel sur Glide App pour plus de 300 références d'articles.",
-      "Implémentation des calculs en temps réel : Chiffre d'affaires (39 085 €), Total des charges (18 261 €) et Bénéfice net (20 823 €).",
+      "Conception du modèle de données relationnel sur Glide App (articles, ventes, stock).",
+      "Implémentation des calculs en temps réel : chiffre d'affaires (environ 50 000 €) et marges.",
       "Création du tableau de bord visuel avec graphiques de répartition par catégorie d'articles."
     ],
     results: [

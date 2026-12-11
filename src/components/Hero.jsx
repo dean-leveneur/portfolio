@@ -43,8 +43,7 @@ export default function Hero() {
                 <div>
                   <div className="text-tech-light font-semibold">Zones Géographiques</div>
                   <div className="text-tech-muted text-[11px] mt-0.5">
-                    • Lyon / Villeurbanne<br />
-                    • La Réunion (Tampon / St-Pierre)
+                    • Lyon
                   </div>
                 </div>
               </div>
@@ -55,7 +54,7 @@ export default function Hero() {
                   <div className="text-tech-light font-semibold">Disponibilité Stage</div>
                   <div className="text-tech-muted text-[11px] mt-0.5">
                     Mi-Juin à Mi-Septembre 2027<br />
-                    Durée : 8 à 14 semaines
+                    Durée : 9 à 14 semaines
                   </div>
                 </div>
               </div>

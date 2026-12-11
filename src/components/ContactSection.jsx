@@ -24,7 +24,7 @@ export default function ContactSection() {
             </h2>
           </div>
           <p className="text-tech-muted text-sm max-w-md mt-4 md:mt-0 font-mono">
-            // Réponse garantie sous 24-48h pour les offres de stage Lyon / La Réunion.
+            // Réponse garantie sous 24-48h pour les offres de stage à Lyon.
           </p>
         </div>
 

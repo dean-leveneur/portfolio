@@ -23,7 +23,7 @@ export default function Contact() {
           Contact
         </h1>
         <p className="text-sm text-minimal-muted max-w-xl">
-          Recherche de stage ingénieur de 8 à 14 semaines à partir de mi-juin 2027.
+          Recherche de stage ingénieur de 9 à 14 semaines à partir de mi-juin 2027.
         </p>
       </div>
 
@@ -36,11 +36,11 @@ export default function Contact() {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 font-mono text-xs text-minimal-muted">
           <div>
             <div className="font-bold text-minimal-dark">Durée & Période</div>
-            <div>8 à 14 semaines (à partir de mi-juin 2027)</div>
+            <div>9 à 14 semaines (à partir de mi-juin 2027)</div>
           </div>
           <div>
             <div className="font-bold text-minimal-dark">Localisation</div>
-            <div>Lyon / Villeurbanne ou La Réunion</div>
+            <div>Lyon</div>
           </div>
         </div>
       </div>

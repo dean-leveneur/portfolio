@@ -88,7 +88,7 @@ export default function AboutSection() {
             </h3>
             
             <p className="text-tech-muted text-sm leading-relaxed">
-              Actuellement élève-ingénieur en 3e année à l'INSA Lyon (spécialisation 3IF), je cherche un stage ingénieur d'une durée de <strong className="text-tech-light">8 à 14 semaines</strong> (à partir de mi-juin 2027) dans une entreprise innovante.
+              Actuellement élève-ingénieur en 3e année à l'INSA Lyon (spécialisation 3IF), je cherche un stage ingénieur d'une durée de <strong className="text-tech-light">9 à 14 semaines</strong> (à partir de mi-juin 2027) dans une entreprise innovante.
             </p>
 
             <div className="space-y-2 font-mono text-xs text-tech-muted pt-2">

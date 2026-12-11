@@ -1,16 +1,16 @@
 export const profileData = {
   name: "Dean Leveneur",
   title: "Élève-Ingénieur INSA Lyon — Spécialisation Informatique (3IF)",
-  tagline: "À la recherche d'un stage ingénieur de 8 à 14 semaines à partir de mi-juin 2027.",
-  location: "Lyon / Villeurbanne | La Réunion (Tampon / St-Pierre)",
+  tagline: "À la recherche d'un stage ingénieur de 9 à 14 semaines à partir de mi-juin 2027.",
+  location: "Lyon",
   email: "dean.leveneur@insa-lyon.fr",
   github: "https://github.com/dean-leveneur",
   linkedin: "https://www.linkedin.com/in/dean-leveneur",
   
   internshipDetails: {
-    duration: "8 à 14 semaines",
+    duration: "9 à 14 semaines",
     startDate: "Mi-juin 2027",
-    geography: "Lyon / Villeurbanne ou La Réunion (Tampon / St-Pierre)"
+    geography: "Lyon"
   },
 
   aboutShort: "Ingénieur en formation 3IF à l'INSA Lyon. Je m'intéresse à l'architecture logicielle, aux systèmes embarqués POSIX/BLE, à la simulation physique du chaos et à l'automatisation par LLM.",
@@ -23,10 +23,10 @@ export const profileData = {
       details: "Spécialisation 3IF : Algorithmique avancée, Programmation C/C++, Réseaux & Protocoles, Système POSIX, Modélisation Orientée Objet, Bases de données."
     },
     {
-      period: "2022 – 2024",
-      school: "CPGE / Prépa Intégrée INSA",
-      degree: "Cycle Préparatoire aux Écoles d'Ingénieurs",
-      details: "Formation intensive en Mathématiques, Physique, Informatique et Sciences de l'Ingénieur."
+      period: "2021 – 2024",
+      school: "Lycée polyvalent Pierre Lagourgue",
+      degree: "Baccalauréat général, mention très bien",
+      details: "Spécialités Mathématiques, Sciences de l'Ingénieur, Numérique et Sciences Informatiques."
     }
   ]
 };

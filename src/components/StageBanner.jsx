@@ -31,11 +31,11 @@ export default function StageBanner() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 font-mono text-xs text-tech-light">
                 <div className="flex items-center gap-2 p-2.5 rounded bg-tech-darkest/70 border border-tech-border/60">
                   <Calendar className="w-4 h-4 text-tech-cyan shrink-0" />
-                  <span>Durée : <strong className="text-tech-cyan">8 à 14 semaines</strong> (Juin 2027)</span>
+                  <span>Durée : <strong className="text-tech-cyan">9 à 14 semaines</strong> (Juin 2027)</span>
                 </div>
                 <div className="flex items-center gap-2 p-2.5 rounded bg-tech-darkest/70 border border-tech-border/60">
                   <MapPin className="w-4 h-4 text-tech-cyan shrink-0" />
-                  <span>Secteurs : <strong className="text-tech-cyan">Lyon / Villeurbanne ou La Réunion</strong></span>
+                  <span>Secteurs : <strong className="text-tech-cyan">Lyon</strong></span>
                 </div>
               </div>
             </div>
