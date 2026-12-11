@@ -33,7 +33,7 @@ export default function Hero() {
             </h1>
 
             <p className="text-tech-muted text-base sm:text-lg max-w-2xl leading-relaxed">
-              Je suis <strong className="text-tech-light font-semibold">Dean Leveneur</strong>, élève-ingénieur en 3e année à l'INSA Lyon (spécialisation 3IF). J'allie la rigueur du bas-niveau (POSIX, C/C++, embarqué BLE) à la puissance du calcul scientifique (Python, RK4) et à l'automatisation par LLM.
+              Je suis <strong className="text-tech-light font-semibold">Dean Leveneur</strong>, élève-ingénieur en 3e année à l'INSA Lyon (spécialisation 3IF). J'allie la rigueur du bas-niveau (C/C++, embarqué BLE, Pozyx) à la puissance du calcul scientifique (Python, RK4) et à l'automatisation par LLM.
             </p>
 
             {/* Quick Specs Grid */}
@@ -114,7 +114,7 @@ export default function Hero() {
                   <div>
                     <span className="text-tech-amber">"specialties":</span> [
                     <div className="pl-4 text-tech-light">
-                      "Programmations POSIX & Threads",<br />
+                      "Programmation C / C++",<br />
                       "IoT & BLE (Arduino / Flutter)",<br />
                       "Simulation Physico-Mathématique (RK4)",<br />
                       "Automatisation LLM & Python"
@@ -134,7 +134,7 @@ export default function Hero() {
                       <div className="text-tech-subtle text-[10px]">INSA Lyon Informatique</div>
                     </div>
                     <div className="p-2 rounded bg-tech-dark border border-tech-border/50">
-                      <div className="text-tech-emerald font-bold text-sm">C / POSIX</div>
+                      <div className="text-tech-emerald font-bold text-sm">C / C++</div>
                       <div className="text-tech-subtle text-[10px]">Systèmes & Gdb</div>
                     </div>
                     <div className="p-2 rounded bg-tech-dark border border-tech-border/50">

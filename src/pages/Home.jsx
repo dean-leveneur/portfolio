@@ -26,7 +26,7 @@ export default function Home() {
         </div>
 
         <p className="text-xl sm:text-2xl font-bold text-minimal-dark leading-snug tracking-tight">
-          Développement software, systèmes embarqués POSIX/BLE et simulation numérique du chaos.
+          Développement software, systèmes embarqués (Arduino, BLE, Pozyx) et simulation numérique du chaos.
         </p>
 
         <div className="flex items-center gap-4 pt-2 font-medium text-xs">

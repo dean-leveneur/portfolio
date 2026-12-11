@@ -15,8 +15,8 @@ export default function AboutSection() {
       icon: Network,
       color: "text-tech-cyan",
       borderColor: "border-tech-cyan/30",
-      title: "Systèmes, POSIX & Réseaux",
-      desc: "Compétences solides en programmation C sous environnement POSIX (threads, sémaphores, mutex). Compréhension approfondie des algorithmes de routage IP (Link State, Distance Vector) et de l'architecture ISO."
+      title: "Systèmes & Réseaux",
+      desc: "Compétences en programmation C et C++ sous Linux, et en programmation système. Compréhension approfondie des algorithmes de routage IP (Link State, Distance Vector) et de l'architecture ISO."
     },
     {
       icon: Activity,

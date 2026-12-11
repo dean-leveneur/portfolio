@@ -23,10 +23,10 @@ export const educationData = [
     period: "Septembre 2024 – Juin 2029",
     description: "Formation d'ingénieur généraliste de haut niveau en informatique.",
     details: [
-      "Cycle Ingénieur 3IF : Programmation Orientée Objet (Java/C++), Systèmes d'exploitation POSIX & Threads, Réseaux & Protocoles (ISO, IP, Routage), Bases de Données (SQL, Oracle, MongoDB), Modélisation UML & Web Java EE.",
+      "Cycle Ingénieur 3IF : Programmation Orientée Objet (Java/C++), Programmation en C, Programmation système, Réseaux & Protocoles (ISO, IP, Routage), Bases de Données (SQL, Oracle, MongoDB), Modélisation UML & Web Java EE.",
       "Cycle FIMI (Formation Initiale aux Métiers d'Ingénieur) : Mathématiques appliquées, physique fondamentale, algorithmique avancée et programmation C."
     ],
-    tags: ["C", "C++", "Java", "POSIX", "Réseaux", "SQL", "Maths Appliquées", "UML"]
+    tags: ["C", "C++", "Java", "Réseaux", "SQL", "Maths Appliquées", "UML"]
   }
 ];
 
@@ -35,17 +35,17 @@ export const skillsData = [
     category: "Langages & Développement",
     skills: [
       { name: "Python", level: "Avancé (Numpy, SciPy, Flask, OpenAI)" },
-      { name: "C / C++", level: "Avancé (POSIX, Microcontrôleurs, Threads)" },
+      { name: "C / C++", level: "Avancé (C, Microcontrôleurs, Arduino)" },
       { name: "Java", level: "Intermédiaire (POO, Java EE)" },
       { name: "Matlab", level: "Pratique scientifique" },
       { name: "JavaScript", level: "Web, Ajax, HTML5/CSS3" }
     ]
   },
   {
-    category: "Systèmes, POSIX & Bas-Niveau",
+    category: "Systèmes & Bas-Niveau",
     skills: [
       { name: "Linux / Unix", level: "Environnement quotidien" },
-      { name: "POSIX Threads", level: "Mutex, Sémaphores, Synchronisation" },
+      { name: "Programmation système", level: "C sous Linux, Git, Docker" },
       { name: "Outillage C", level: "Make, GDB, Valgrind" },
       { name: "Architecture matérielle", level: "Circuits logiques, Assembleur, Drivers E/S" }
     ]

@@ -16,7 +16,7 @@ export default function About() {
               À propos
             </h1>
             <p className="text-sm text-minimal-muted leading-relaxed font-medium max-w-xl">
-              Élève-ingénieur en 3e année à l'INSA Lyon (département Informatique - 3IF). Mon profil combine la programmation bas-niveau POSIX/C, la modélisation physico-mathématique, les réseaux et l'automatisation LLM.
+              Élève-ingénieur en 3e année à l'INSA Lyon (département Informatique - 3IF). Mon profil combine la programmation bas-niveau C/C++, la modélisation physico-mathématique, les réseaux et l'automatisation LLM.
             </p>
           </div>
 
