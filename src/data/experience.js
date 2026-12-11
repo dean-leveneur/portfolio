@@ -27,6 +27,18 @@ export const educationData = [
       "Cycle FIMI (Formation Initiale aux Métiers d'Ingénieur) : Mathématiques appliquées, physique fondamentale, algorithmique avancée et programmation C."
     ],
     tags: ["C", "C++", "Java", "Réseaux", "SQL", "Maths Appliquées", "UML"]
+  },
+  {
+    type: "education",
+    degree: "Baccalauréat général, mention très bien",
+    institution: "Lycée polyvalent Pierre Lagourgue",
+    location: "La Réunion, France",
+    period: "2021 - 2024",
+    description: "Baccalauréat général, spécialités Mathématiques, Sciences de l'Ingénieur et Numérique et Sciences Informatiques.",
+    details: [
+      "Spécialités : Mathématiques, Sciences de l'Ingénieur, Numérique et Sciences Informatiques."
+    ],
+    tags: ["Mathématiques", "Sciences de l'Ingénieur", "NSI"]
   }
 ];
 
