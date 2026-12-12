@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" fill="none">
+  <rect width="600" height="360" rx="12" fill="#F3F4F6"/>
+
+  <!-- Subtle Grid Background -->
+  <path d="M0 60H600M0 120H600M0 180H600M0 240H600M0 300H600" stroke="#E5E7EB" stroke-width="1"/>
+  <path d="M100 0V360M200 0V360M300 0V360M400 0V360M500 0V360" stroke="#E5E7EB" stroke-width="1"/>
+
+  <!-- Agenda Week Grid -->
+  <rect x="90" y="60" width="420" height="240" rx="8" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="2"/>
+  <path d="M150 60V300M210 60V300M270 60V300M330 60V300M390 60V300M450 60V300" stroke="#E5E7EB" stroke-width="1"/>
+  <path d="M90 100H510M90 140H510M90 180H510M90 220H510M90 260H510" stroke="#E5E7EB" stroke-width="1"/>
+
+  <!-- Event Blocks -->
+  <rect x="156" y="106" width="48" height="68" rx="6" fill="#111827"/>
+  <rect x="216" y="146" width="48" height="48" rx="6" fill="#2563EB"/>
+  <rect x="276" y="86" width="48" height="88" rx="6" fill="#9CA3AF"/>
+  <rect x="336" y="186" width="48" height="68" rx="6" fill="#2563EB"/>
+  <rect x="396" y="126" width="48" height="48" rx="6" fill="#111827"/>
+  <rect x="456" y="206" width="48" height="68" rx="6" fill="#9CA3AF"/>
+
+  <!-- Current Time Line -->
+  <path d="M90 170H510" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="90" cy="170" r="5" fill="#DC2626"/>
+</svg>
