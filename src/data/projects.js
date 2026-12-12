@@ -140,7 +140,7 @@ export const projectsData = [
 
     context: "To-do list, agenda en grille horaire, suivi de candidatures de stage, examens et habitudes, dans une appli web sans serveur, sans framework et sans build. Les données restent dans le navigateur (localStorage versionné, export et import JSON).",
     whatWasDone: [
-      "Construit avec l'aide d'une IA sous ma direction : je définis le besoin et les choix, je relis, je teste, je corrige. C'est moi qui ai fait retirer les données d'exemple et la synchronisation Google, et refaire l'agenda en grille horaire. 48 tests unitaires, intégration continue, démo en ligne : https://dean-leveneur.github.io/flowboard/"
+      "Construit avec l'aide d'une IA sous ma direction : je définis le besoin et les choix, je relis, je teste, je corrige. C'est moi qui ai fait retirer les données d'exemple et refaire l'agenda en grille horaire. 48 tests unitaires, intégration continue, démo en ligne : https://dean-leveneur.github.io/flowboard/"
     ],
     results: []
   }
