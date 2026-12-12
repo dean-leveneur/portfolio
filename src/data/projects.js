@@ -122,5 +122,26 @@ export const projectsData = [
     results: [
       "Application déployée en production et utilisée quotidiennement pour la gestion des ventes au comptoir."
     ]
+  },
+
+  {
+    id: "flowboard",
+    slug: "flowboard",
+    featured: false,
+    title: "Flowboard, tableau de bord de productivité personnel",
+    category: "Web & Outils",
+    tagline: "To-do list, agenda en grille horaire, suivi de candidatures de stage, examens et habitudes, dans une appli web sans serveur, sans framework et sans build. Les données restent dans le navigateur (localStorage versionné, export et import JSON).",
+    period: "2026",
+    techStack: ["HTML", "CSS", "JavaScript vanilla"],
+    githubUrl: "https://github.com/dean-leveneur/flowboard",
+    demoUrl: "https://dean-leveneur.github.io/flowboard/",
+    detailPath: "/projets/flowboard",
+    image: "./images/flowboard-cover.svg",
+
+    context: "To-do list, agenda en grille horaire, suivi de candidatures de stage, examens et habitudes, dans une appli web sans serveur, sans framework et sans build. Les données restent dans le navigateur (localStorage versionné, export et import JSON).",
+    whatWasDone: [
+      "Construit avec l'aide d'une IA sous ma direction : je définis le besoin et les choix, je relis, je teste, je corrige. C'est moi qui ai fait retirer les données d'exemple et la synchronisation Google, et refaire l'agenda en grille horaire. 48 tests unitaires, intégration continue, démo en ligne : https://dean-leveneur.github.io/flowboard/"
+    ],
+    results: []
   }
 ];

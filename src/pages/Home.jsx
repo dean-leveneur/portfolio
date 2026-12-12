@@ -58,7 +58,7 @@ export default function Home() {
             to="/projets" 
             className="text-xs font-semibold text-minimal-muted hover:text-minimal-dark transition-colors flex items-center gap-1"
           >
-            <span>Voir les 5 projets</span>
+            <span>Voir les 6 projets</span>
             <ArrowRight className="w-3.5 h-3.5" />
           </Link>
         </div>

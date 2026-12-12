@@ -11,6 +11,7 @@ import CaseStudyMapmynet from './pages/CaseStudyMapmynet';
 import CaseStudyDoublePendule from './pages/CaseStudyDoublePendule';
 import CaseStudyRunHelico from './pages/CaseStudyRunHelico';
 import CaseStudyInventory from './pages/CaseStudyInventory';
+import CaseStudyFlowboard from './pages/CaseStudyFlowboard';
 import About from './pages/About';
 import Contact from './pages/Contact';
 
@@ -39,6 +40,7 @@ export default function App() {
             <Route path="/projets/double-pendule" element={<CaseStudyDoublePendule />} />
             <Route path="/projets/run-helico-ai" element={<CaseStudyRunHelico />} />
             <Route path="/projets/inventory-app" element={<CaseStudyInventory />} />
+            <Route path="/projets/flowboard" element={<CaseStudyFlowboard />} />
             <Route path="/a-propos" element={<About />} />
             <Route path="/contact" element={<Contact />} />
           </Routes>
