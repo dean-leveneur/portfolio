@@ -1,27 +1,49 @@
 export const projectsData = [
   {
-    id: "escablind",
-    slug: "escablind",
+    id: "run-helico-ai",
+    slug: "run-helico-ai",
     featured: true,
-    title: "EscaBlind - Guidage Haptique pour Escalade Inclusive",
-    category: "Embarqué & IoT",
-    tagline: "Dispositif d'aide à l'escalade pour personnes malvoyantes - Balises UWB Pozyx, BLE, vibreur haptique PWM et application Flutter.",
-    period: "2023 - 2024",
-    techStack: ["Balises UWB Pozyx", "Arduino / ESP32", "BLE 4.2+", "Vibreur Haptique (PWM)", "Flutter / Dart (TTS)"],
-    githubUrl: "https://github.com/dean-leveneur/escablind",
-    detailPath: "/projets/escablind",
-    image: "./images/escablind-cover.png",
+    title: "RunMail - Automatisation IA de Réponses E-mails",
+    category: "IA & Automatisation",
+    tagline: "Assistant générant des réponses aux e-mails via l'API OpenAI et une interface web.",
+    period: "2025",
+    techStack: ["Python", "Flask", "OpenAI LLM API", "IMAP / SMTP"],
+    githubUrl: "https://github.com/dean-leveneur/RunMail",
+    detailPath: "/projets/run-helico-ai",
+    image: "./images/runmail-cover.png",
     
-    context: "Permettre à une personne malvoyante ou non-voyante de grimper en toute autonomie sur un mur d'escalade grâce au positionnement ultra-précis UWB Pozyx, un guidage vocal oralisé et un retour haptique par vibration.",
+    context: "Automatiser le traitement d'environ 50 e-mails clients par jour pour l'entreprise Run Hélico.",
     whatWasDone: [
-      "Intégration des balises UWB Pozyx pour la géolocalisation 3D exacte du grimpeur et protocole BLE d'appairage avec le smartphone.",
-      "Développement du firmware Arduino contrôlant un vibreur haptique avec intensité PWM proportionnelle à la proximité de la cible.",
-      "Conception de l'application Flutter intégrant la création de parcours (enregistrement de positions successives) et la sélection de voies.",
-      "Implémentation du guidage vocal en temps réel énonçant à l'oral les coordonnées relatives (X, Y, Z) de la prochaine prise par rapport à l'Arduino."
+      "Développement d'un service Flask analysant les messages entrants via le protocole IMAP.",
+      "Intégration de l'API OpenAI avec règles de prompt personnalisées pour formuler des réponses adaptées à la charte et aux disponibilités.",
+      "Expédition automatique ou création de brouillons via SMTP avec interface web de contrôle."
     ],
     results: [
-      "Validation expérimentale sur mur d'escalade d'essai avec guidage centimétrique haptique et vocal.",
-      "Autonomie complète du grimpeur sans besoin d'assistance humaine permanente."
+      "~50 e-mails/jour traités automatiquement en environnement réel.",
+    ]
+  },
+
+  {
+    id: "inventory-app",
+    slug: "inventory-app",
+    featured: true,
+    title: "Gestion de Stock & Ventes Terrain",
+    category: "Web & Outils",
+    tagline: "Application mobile métier pour le suivi du chiffre d'affaires, des dépenses et la gestion de stock.",
+    period: "2025",
+    techStack: ["Glide App", "Data Modeling", "Calculateur de Marges"],
+    githubUrl: null, // No GitHub repository for Glide App
+    detailPath: "/projets/inventory-app",
+    image: "./images/inventory-glide-app.png",
+    
+    context: "Offrir une solution mobile simple aux vendeurs terrain pour comptabiliser les ventes, analyser la rentabilité par catégorie et suivre l'état du stock sans tableur complexe.",
+    whatWasDone: [
+      "Conception du modèle de données relationnel sur Glide App (articles, ventes, stock).",
+      "Implémentation des calculs en temps réel : chiffre d'affaires (environ 50 000 €) et marges.",
+      "Création du tableau de bord visuel avec graphiques de répartition par catégorie d'articles."
+    ],
+    results: [
+      "Application déployée en production et utilisée quotidiennement pour la gestion des ventes au comptoir."
     ]
   },
 
@@ -51,76 +73,28 @@ export const projectsData = [
   },
 
   {
-    id: "double-pendule",
-    slug: "double-pendule",
-    featured: true,
-    title: "Double Pendule - Modélisation du Chaos Numérique",
-    category: "Physique & Modélisation",
-    tagline: "Résolution RK4 des équations de Lagrange, cartes de temps de retournement et banc physique MDF.",
-    period: "2025",
-    techStack: ["Python", "NumPy & SciPy", "Runge-Kutta 4 (RK4)", "Banc MDF Laser"],
-    githubUrl: "https://github.com/dean-leveneur/double-pendulum",
-    detailPath: "/projets/double-pendule",
-    image: "./images/double-pendulum-cover.png",
-    
-    context: "Étudier et modéliser la transition du régime périodique au chaos déterministe dans un système mécanique non-linéaire à deux degrés de liberté.",
-    whatWasDone: [
-      "Dérivation analytique des équations du mouvement de Lagrange à 4 variables d'état (θ1, θ2, ω1, ω2).",
-      "Résolution numérique par intégration Runge-Kutta d'ordre 4 (RK4) sous SciPy/NumPy.",
-      "Génération des cartes de temps de retournement (échelle logarithmique) en fonction des angles initiaux (θ1, θ2) et calcul des exposants de Lyapunov.",
-      "Fabrication d'un banc d'essai mécanique réel en MDF découpé au laser."
-    ],
-    results: [
-      "Visualisation précise des zones fractales de divergence et d'instabilité du système.",
-      "Comparaison entre le modèle théorique sans frottement et les mesures expérimentales du banc MDF."
-    ]
-  },
-
-  {
-    id: "run-helico-ai",
-    slug: "run-helico-ai",
+    id: "escablind",
+    slug: "escablind",
     featured: false,
-    title: "RunMail - Automatisation IA de Réponses E-mails",
-    category: "IA & Automatisation",
-    tagline: "Assistant générant des réponses aux e-mails via l'API OpenAI et une interface web.",
-    period: "2025",
-    techStack: ["Python", "Flask", "OpenAI LLM API", "IMAP / SMTP"],
-    githubUrl: "https://github.com/dean-leveneur/RunMail",
-    detailPath: "/projets/run-helico-ai",
-    image: "./images/runmail-cover.png",
+    title: "EscaBlind - Guidage Haptique pour Escalade Inclusive",
+    category: "Embarqué & IoT",
+    tagline: "Dispositif d'aide à l'escalade pour personnes malvoyantes - Balises UWB Pozyx, BLE, vibreur haptique PWM et application Flutter.",
+    period: "2023 - 2024",
+    techStack: ["Balises UWB Pozyx", "Arduino / ESP32", "BLE 4.2+", "Vibreur Haptique (PWM)", "Flutter / Dart (TTS)"],
+    githubUrl: "https://github.com/dean-leveneur/escablind",
+    detailPath: "/projets/escablind",
+    image: "./images/escablind-cover.png",
     
-    context: "Automatiser le traitement d'environ 50 e-mails clients par jour pour l'entreprise Run Hélico.",
+    context: "Permettre à une personne malvoyante ou non-voyante de grimper en toute autonomie sur un mur d'escalade grâce au positionnement ultra-précis UWB Pozyx, un guidage vocal oralisé et un retour haptique par vibration.",
     whatWasDone: [
-      "Développement d'un service Flask analysant les messages entrants via le protocole IMAP.",
-      "Intégration de l'API OpenAI avec règles de prompt personnalisées pour formuler des réponses adaptées à la charte et aux disponibilités.",
-      "Expédition automatique ou création de brouillons via SMTP avec interface web de contrôle."
+      "Intégration des balises UWB Pozyx pour la géolocalisation 3D exacte du grimpeur et protocole BLE d'appairage avec le smartphone.",
+      "Développement du firmware Arduino contrôlant un vibreur haptique avec intensité PWM proportionnelle à la proximité de la cible.",
+      "Conception de l'application Flutter intégrant la création de parcours (enregistrement de positions successives) et la sélection de voies.",
+      "Implémentation du guidage vocal en temps réel énonçant à l'oral les coordonnées relatives (X, Y, Z) de la prochaine prise par rapport à l'Arduino."
     ],
     results: [
-      "~50 e-mails/jour traités automatiquement en environnement réel.",
-    ]
-  },
-
-  {
-    id: "inventory-app",
-    slug: "inventory-app",
-    featured: false,
-    title: "Gestion de Stock & Ventes Terrain",
-    category: "Web & Outils",
-    tagline: "Application mobile métier pour le suivi du chiffre d'affaires, des dépenses et la gestion de stock.",
-    period: "2025",
-    techStack: ["Glide App", "Data Modeling", "Calculateur de Marges"],
-    githubUrl: null, // No GitHub repository for Glide App
-    detailPath: "/projets/inventory-app",
-    image: "./images/inventory-glide-app.png",
-    
-    context: "Offrir une solution mobile simple aux vendeurs terrain pour comptabiliser les ventes, analyser la rentabilité par catégorie et suivre l'état du stock sans tableur complexe.",
-    whatWasDone: [
-      "Conception du modèle de données relationnel sur Glide App (articles, ventes, stock).",
-      "Implémentation des calculs en temps réel : chiffre d'affaires (environ 50 000 €) et marges.",
-      "Création du tableau de bord visuel avec graphiques de répartition par catégorie d'articles."
-    ],
-    results: [
-      "Application déployée en production et utilisée quotidiennement pour la gestion des ventes au comptoir."
+      "Validation expérimentale sur mur d'escalade d'essai avec guidage centimétrique haptique et vocal.",
+      "Autonomie complète du grimpeur sans besoin d'assistance humaine permanente."
     ]
   },
 
@@ -143,5 +117,31 @@ export const projectsData = [
       "Construit avec l'aide d'une IA sous ma direction : je définis le besoin et les choix, je relis, je teste, je corrige. C'est moi qui ai fait retirer les données d'exemple et refaire l'agenda en grille horaire. 48 tests unitaires, intégration continue, démo en ligne : https://dean-leveneur.github.io/flowboard/"
     ],
     results: []
+  },
+
+  {
+    id: "double-pendule",
+    slug: "double-pendule",
+    featured: false,
+    title: "Double Pendule - Modélisation du Chaos Numérique",
+    category: "Physique & Modélisation",
+    tagline: "Résolution RK4 des équations de Lagrange, cartes de temps de retournement et banc physique MDF.",
+    period: "2025",
+    techStack: ["Python", "NumPy & SciPy", "Runge-Kutta 4 (RK4)", "Banc MDF Laser"],
+    githubUrl: "https://github.com/dean-leveneur/double-pendulum",
+    detailPath: "/projets/double-pendule",
+    image: "./images/double-pendulum-cover.png",
+    
+    context: "Étudier et modéliser la transition du régime périodique au chaos déterministe dans un système mécanique non-linéaire à deux degrés de liberté.",
+    whatWasDone: [
+      "Dérivation analytique des équations du mouvement de Lagrange à 4 variables d'état (θ1, θ2, ω1, ω2).",
+      "Résolution numérique par intégration Runge-Kutta d'ordre 4 (RK4) sous SciPy/NumPy.",
+      "Génération des cartes de temps de retournement (échelle logarithmique) en fonction des angles initiaux (θ1, θ2) et calcul des exposants de Lyapunov.",
+      "Fabrication d'un banc d'essai mécanique réel en MDF découpé au laser."
+    ],
+    results: [
+      "Visualisation précise des zones fractales de divergence et d'instabilité du système.",
+      "Comparaison entre le modèle théorique sans frottement et les mesures expérimentales du banc MDF."
+    ]
   }
 ];

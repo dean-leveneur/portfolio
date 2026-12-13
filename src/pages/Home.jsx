@@ -26,7 +26,11 @@ export default function Home() {
         </div>
 
         <p className="text-xl sm:text-2xl font-bold text-minimal-dark leading-snug tracking-tight">
-          Développement software, systèmes embarqués (Arduino, BLE, Pozyx) et simulation numérique du chaos.
+          Développement, data et IA appliquée. Python, SQL, intégration LLM, code testé et CI au vert.
+        </p>
+
+        <p className="text-sm sm:text-base text-minimal-muted leading-relaxed max-w-2xl">
+          Je livre des outils utilisés en conditions réelles : RunMail, assistant de réponse aux e-mails par IA, environ 50 e-mails par jour, et une application de gestion de stock et de ventes, environ 50 000 euros de chiffre d'affaires suivi. Stage 3A de 9 à 14 semaines cherché à Lyon, été 2027.
         </p>
 
         <div className="flex items-center gap-4 pt-2 font-medium text-xs">
