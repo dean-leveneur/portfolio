@@ -39,7 +39,7 @@ export const projectsData = [
     context: "Offrir une solution mobile simple aux vendeurs terrain pour comptabiliser les ventes, analyser la rentabilité par catégorie et suivre l'état du stock sans tableur complexe.",
     whatWasDone: [
       "Conception du modèle de données relationnel sur Glide App (articles, ventes, stock).",
-      "Implémentation des calculs en temps réel : chiffre d'affaires (environ 50 000 €) et marges.",
+      "Implémentation des calculs en temps réel : chiffre d'affaires (plus de 50 000 €) et marges.",
       "Création du tableau de bord visuel avec graphiques de répartition par catégorie d'articles."
     ],
     results: [
