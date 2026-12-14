@@ -30,7 +30,7 @@ export default function Home() {
         </p>
 
         <p className="text-sm sm:text-base text-minimal-muted leading-relaxed max-w-2xl">
-          Je livre des outils utilisés en conditions réelles : RunMail, assistant de réponse aux e-mails par IA, environ 50 e-mails par jour, et une application de gestion de stock et de ventes, environ 50 000 euros de chiffre d'affaires suivi. Stage 3A de 9 à 14 semaines cherché à Lyon, été 2027.
+          Je livre des outils utilisés en conditions réelles : RunMail, assistant de réponse aux e-mails par IA, environ 50 e-mails par jour, et une application de gestion de stock et de ventes, plus de 50 000 euros de chiffre d'affaires suivi. Stage 3A de 9 à 14 semaines cherché à Lyon, été 2027.
         </p>
 
         <div className="flex items-center gap-4 pt-2 font-medium text-xs">
